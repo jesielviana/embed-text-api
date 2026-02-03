@@ -39,8 +39,8 @@ async def get_embedding(request: TextRequest):
         raise HTTPException(status_code=503, detail="Model not loaded yet")
     
     try:
-        # Generate embedding
-        embedding = model.encode(request.text)
+        # Generate embedding Pre-normalized
+        embedding = model.encode(request.text, normalize_embeddings=True)
         
         # Convert to list of floats
         embedding_list = embedding.tolist()
