@@ -8,8 +8,8 @@ This document defines the API contract for the embeddings service.
 
 ---
 
-## OpenAI-Compatible Endpoint
-> https://developers.openai.com/api/reference/resources/embeddings/methods/create
+**OpenAI-Compatible Endpoint**
+> [https://developers.openai.com/api/reference/resources/embeddings/methods/create](https://openrouter.ai/docs/api/api-reference/embeddings/create-embeddings)
 
 ### Create Embeddings
 
