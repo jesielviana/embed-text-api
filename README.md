@@ -1,3 +1,7 @@
+# Embed text API
+
+[API doc](API_CONTRACT.md)
+
 ## Running with Virtual Environment
 
 This isolates your project dependencies from the system.
@@ -34,4 +38,3 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
-# embed-text-api
